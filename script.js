@@ -440,6 +440,12 @@ async function addExample(label) {
 
 }
 
+localStorage.clear();
+
+console.log(
+    "ALL DATA CLEARED"
+);
+
 async function app() {
 
     if(
