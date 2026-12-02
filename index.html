@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>AI Object Trainer</title>
+  <meta
+          name="theme-color"
+          content="#4CAF50">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/knn-classifier"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link
+          rel="manifest"
+          href="manifest.json">
+</head>
+
+<body>
+
+<h1>AI Object Trainer</h1>
+
+<div id="cameraContainer">
+
+    <video
+        id="webcam"
+        autoplay
+        playsinline
+        muted
+        width="640">
+    </video>
+
+    <div id="roiBox">
+
+        <div id="resizeHandle"></div>
+
+    </div>
+
+</div>
+
+<div id="classButtons">
+</div>
+
+<br><br>
+<!--
+<button id="mug">Mug</button>
+<button id="mouse">Mouse</button>
+<button id="phone">Phone</button>
+
+<button id="glasses">
+    Glasses
+</button>
+
+<button id="bottle">
+    Bottle
+</button>
+-->
+<button id="switchCamera">
+    Camera
+</button>
+
+<button id="exportProject">
+    Export
+</button>
+
+<input
+        type="file"
+        id="importProject"
+        style="display:none"
+/>
+
+<button id="importButton">
+    Import
+</button>
+
+<button id="train">
+  Train
+</button>
+
+<button id="save">
+    Save
+</button>
+
+<input
+    type="file"
+    id="loadModel"
+    multiple
+/>
+
+<button id="load">
+    Load
+</button>
+
+<!--
+<button id="roiPlus">
+    ROI +
+</button>
+
+<button id="roiMinus">
+    ROI -
+</button>
+-->
+
+<input
+        id="newClass"
+        placeholder="Class name">
+
+<button id="addClass">
+    Add Class
+</button>
+
+<p id="counts"></p>
+
+<hr>
+
+<h2 id="prediction">
+Waiting...
+</h2>
+
+
+<canvas
+    id="cropCanvas"
+    width="224"
+    height="224"
+    style="
+        border:2px solid red;
+        margin-top:10px;
+    ">
+</canvas>
+
+<!--
+<canvas
+    id="cropCanvas"
+    width="224"
+    height="224"
+    style="display:none;">
+</canvas>
+-->
+
+<script src="script.js"></script>
+
+</body>
+</html>
