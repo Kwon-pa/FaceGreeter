@@ -1002,9 +1002,11 @@ function createClassButton(name) {
                newName;
 
            counts[newName] =
-               counts[name];
+               counts[name] ?? 0;
 
            delete counts[name];
+
+           saveTrainingData();
 
            button.innerText =
                newName;
