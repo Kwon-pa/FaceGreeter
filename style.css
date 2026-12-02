@@ -69,3 +69,12 @@ video{
     margin: 2px;
     padding: 4px 8px;
 }
+
+button,
+input[type="text"],
+input[type="file"] {
+
+    height: 30px;
+
+    box-sizing: border-box;
+}
