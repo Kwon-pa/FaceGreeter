@@ -1,6 +1,6 @@
 {
-  "name": "AI Object Trainer",
-  "short_name": "AI Trainer",
+  "name": "AI Face Greeter",
+  "short_name": "Face Greeter",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",

@@ -37,15 +37,15 @@ let currentCamera =
 
 let labels = [
 
-    "Mug",
+    "Person1",
 
-    "Mouse",
+    "Person2",
 
-    "Phone",
+    "Person3",
 
-    "Glasses",
+    "Person4",
 
-    "Bottle"
+    "Person5"
 ];
 
 const savedLeft =
