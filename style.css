@@ -62,4 +62,9 @@ video{
 
 #classButtons {
     margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+#classButtons button {
+    margin: 3px;
 }
