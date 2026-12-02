@@ -59,3 +59,11 @@ video{
 
     border:2px solid red;
 }
+
+#classButtons {
+    margin-top: 20px;
+}
+
+#cameraContainer {
+    margin-bottom: 30px;
+}
