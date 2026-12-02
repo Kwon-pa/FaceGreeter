@@ -1,6 +1,6 @@
 {
-  "name": "AI Face Greeter",
-  "short_name": "Face Greeter",
+  "name": "Face Greeter",
+  "short_name": "FaceGreeter",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",
