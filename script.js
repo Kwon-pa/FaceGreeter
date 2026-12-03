@@ -8,7 +8,7 @@ function sayHello(name) {
 
     if(
         lastPerson === name &&
-        now - lastSpeakTime < 10000
+        now - lastSpeakTime < 15000
     ) {
         return;
     }
@@ -708,7 +708,7 @@ async function trainModel() {
         );
 
     await model.fit(xs, ys, {
-        epochs: 20,
+        epochs: 30,
 
         callbacks: {
             onEpochEnd:
@@ -777,7 +777,7 @@ async function predict() {
             let label =
                 labels[maxIndex];
 
-            if(maxValue < 0.8) {
+            if(maxValue < 0.95) {
 
                 label = "Unknown";
 
