@@ -67,14 +67,22 @@ video{
 
 #classButtons button {
     margin: 2px;
-    padding: 4px 8px;
+    padding: 3px 8px;
 }
 
-button,
-input[type="text"],
-input[type="file"] {
+button {
+    padding: 3px 6px;
+}
+
+/*button,
+#newClass {
 
     height: 30px;
 
     box-sizing: border-box;
 }
+
+#loadModel {
+
+    height: 30px;
+}*/
