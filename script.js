@@ -383,6 +383,8 @@ async function addExample(label) {
             true
         );
 
+    counts[label]++;
+
     const data =
         await activation.data();
 
@@ -408,7 +410,6 @@ async function addExample(label) {
     //    trainingClassNames
     //);
 
-    counts[label]++;
 
     let text = "";
 
@@ -439,12 +440,6 @@ async function addExample(label) {
     //);
 
 }
-
-localStorage.clear();
-
-console.log(
-    "ALL DATA CLEARED"
-);
 
 async function app() {
 
