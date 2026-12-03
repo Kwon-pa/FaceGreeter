@@ -67,11 +67,11 @@ video{
 
 #classButtons button {
     margin: 2px;
-    padding: 1px 8px;
+    padding: 0px 8px;
 }
 
 button {
-    padding: 1px 6px;
+    padding: 0px 6px;
 }
 
 /*button,
