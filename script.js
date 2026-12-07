@@ -383,7 +383,6 @@ async function addExample(label) {
             true
         );
 
-    counts[label]++;
 
     const data =
         await activation.data();
@@ -410,6 +409,7 @@ async function addExample(label) {
     //    trainingClassNames
     //);
 
+    counts[label]++;
 
     let text = "";
 
@@ -638,7 +638,7 @@ async function app() {
 
     /*
 
-    document
+ docum   ent
         .getElementById("roiMinus")
         .onclick = () => {
 
@@ -1001,7 +1001,7 @@ function createClassButton(name) {
 
            delete counts[name];
 
-           saveTrainingData();
+          // saveTrainingData();
 
            button.innerText =
                newName;
@@ -1094,11 +1094,11 @@ resetButton.onclick =
 
    const defaultClasses = [
 
-       "Mug",
-       "Mouse",
-       "Phone",
-       "Glasses",
-       "Bottle"
+       "Person1",
+       "Person2",
+       "Person3",
+       "Person4",
+       "Person5"
    ];
 
    if(
