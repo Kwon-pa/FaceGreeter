@@ -837,7 +837,7 @@ async function predict() {
 async function saveModel() {
 
     await model.save(
-        "downloads://mug-mouse-phone"
+        "downloads://face-greeter"
     );
 
     await model.save(
